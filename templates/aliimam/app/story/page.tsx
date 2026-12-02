@@ -1,4 +1,5 @@
 import { StoryCard } from "@/components/story/story"
+import { Branding } from "@/components/works/branding"
 import { storySource } from "@/lib/source"
 
 type Showcase = {
@@ -26,7 +27,7 @@ export default function Page() {
     <article className="border-y-2 border-dotted">
       <div className="mx-auto border-x-2 border-dotted max-w-6xl py-10 px-2">
       <h2 className="mb-2 text-center text-5xl font-serif">
-        Story
+        Projects
       </h2>
       <h3 className="text-muted-foreground mx-auto mb-8 text-center text-lg">
         Ali Imam's journey in the world of design and development.
@@ -44,6 +45,10 @@ export default function Page() {
         ))}
       </div>
       </div>
+      <h2 className="border-y-2 border-dotted py-10 text-center font-serif text-5xl">
+        Branding
+      </h2>
+      <Branding />
     </article>
   )
 }
