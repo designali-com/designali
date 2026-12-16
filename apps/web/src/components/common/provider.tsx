@@ -35,7 +35,7 @@ export function Provider({
           </TooltipProvider>
         </ActiveThemeProvider>
       </ThemeProvider>
-      <GoogleAnalytics gaId="G-85BCJQ64HE" />
+      <GoogleAnalytics gaId="G-9B3NB2CWGL" />
       <Analytics />
     </div>
   )
